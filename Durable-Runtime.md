@@ -1,5 +1,9 @@
 # Durable Runtime
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The recovery source updated on 23 December validates recorded results and their digests to settle known/uncertain usage; its explicit boundary is that a failed wave never publishes its staged writes. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 A model is nondeterministic; accepted transitions must be reconstructible from recorded inputs and versioned rules. Durable execution is not the same as deterministic model inference.
 
 ## Identities

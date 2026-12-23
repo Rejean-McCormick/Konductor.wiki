@@ -1,5 +1,9 @@
 # Qualification and Diagnostics
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The 21 December owner report records 87 passing local synthetic tests, zero failures and one real-sandbox test deselected, plus loopback SDK/HTTP smoke and a synthetic D0–D4 benchmark. Local checks exist for all 40 qualification scenarios; no task is DONE. The kernel, agentic execution, hands/effect ledger, evidence memory, HTTP/CLI/SDK and local operator console are development implementations. K041–K043 integrations remain blocked on owner contracts/qualification. The 21 December campaign is historical relative to the later recovery source. Formal profile qualification, verified dependencies, real sandbox, external providers, PostgreSQL staging and production deployment remain open. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 Qualification is evidence-based, version-specific and profile-specific. A source file, passing syntax check, generic test suite or successful demonstration cannot establish universal conformance.
 
 ## Qualification sequence
@@ -24,7 +28,7 @@ Do not assume test markers provide an OS-level network or filesystem boundary. R
 
 ## Q01–Q40 acceptance matrix
 
-The following is an English interpretation of the normative scenarios in `docs/architecture/06_CONTRATS_ET_QUALIFICATION.md`. The machine mapping is in `docs/implementation/tracking/QUALIFICATION_MAP.json`. All 40 were NOT_RUN in the V0.3 source snapshot; this table does not change that status.
+The following is an English interpretation of the normative scenarios in `docs/architecture/06_CONTRATS_ET_QUALIFICATION.md`. The machine mapping is in `docs/implementation/tracking/QUALIFICATION_MAP.json`. All 40 were NOT_RUN in the historical V0.3 source snapshot. The 21 December V0.4 report records local candidate checks for all 40, not full normative qualification; this table remains the normative scenario guide.
 
 | ID | Scenario | Required evidence |
 |---|---|---|

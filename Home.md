@@ -1,12 +1,18 @@
 # Konductor
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The runtime version and local qualification evidence are updated from 0.3.0.dev0 to 0.4.0.dev0, without claiming normative qualification.
+>
+> **Version/scope: ** 0.4.0.dev0 (local-tested development; architecture reference v2.0). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 **A durable, adaptive and governed agentic AI runtime.**
 
 Konductor turns a bounded mission into verifiable work. It combines deterministic execution, model calls, workflows, specialized agents, external tools, evidence and human decisions under one native execution authority: the Konductor Kernel.
 
 Konductor is not a model provider, a chatbot framework, a universal business-task manager or an identity provider. It is a control plane for AI execution. Applications may integrate Konductor without transferring ownership of their domain data, policies or decisions.
 
-> **Version scope:** this wiki describes architecture reference v2.0 and the source snapshot runtime `0.3.0.dev0`. The architecture describes the intended system. The code is an unqualified development implementation. Production readiness, external integrations and Q01–Q40 qualification have not been established. See [Implementation Status](Implementation-Status) before operational use.
+> **Version scope:** this wiki describes architecture reference v2.0 and the source snapshot runtime `0.4.0.dev0`. The architecture describes the intended system. The code is a local-tested development implementation, not normatively qualified. Production readiness, external integrations and Q01–Q40 qualification have not been established. See [Implementation Status](Implementation-Status) before operational use.
 
 ## Start here
 

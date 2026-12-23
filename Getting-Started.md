@@ -1,6 +1,10 @@
 # Getting Started
 
-This guide targets an **isolated local simulation** using Konductor `0.3.0.dev0`. It is a development walkthrough, not a claim that the current runtime has passed functional qualification. Use synthetic documents only. Do not point the runtime at real production data, credentials or services.
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The kernel, agentic execution, hands/effect ledger, evidence memory, HTTP/CLI/SDK and local operator console are development implementations. K041–K043 integrations remain blocked on owner contracts/qualification. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
+This guide targets an **isolated local simulation** using Konductor `0.4.0.dev0`. It is a development walkthrough, not a claim that the current runtime has passed functional qualification. Use synthetic documents only. Do not point the runtime at real production data, credentials or services.
 
 ## Prerequisites
 

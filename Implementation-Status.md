@@ -1,7 +1,11 @@
 # Implementation Status
 
-**Reference architecture: v2.0. Runtime snapshot: 0.3.0.dev0.**  
-Status recorded for the 21 December 2026 source snapshot.
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The 21 December owner report records 87 passing local synthetic tests, zero failures and one real-sandbox test deselected, plus loopback SDK/HTTP smoke and a synthetic D0–D4 benchmark. Local checks exist for all 40 qualification scenarios; no task is DONE. The kernel, agentic execution, hands/effect ledger, evidence memory, HTTP/CLI/SDK and local operator console are development implementations. K041–K043 integrations remain blocked on owner contracts/qualification. The 21 December campaign is historical relative to the later recovery source. Formal profile qualification, verified dependencies, real sandbox, external providers, PostgreSQL staging and production deployment remain open. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
+**Reference architecture: v2.0. Historical runtime snapshot: 0.3.0.dev0.**  
+The following V0.3 notes are retained as historical context. See the current checkpoint above for V0.4 (21–23 December 2026).
 
 This page separates the intended architecture from source implementation and verified outcomes. Consult the current main repository `docs/implementation/tracking/STATE.json` before relying on these historical counts.
 
@@ -26,9 +30,9 @@ The V0.3 batch enriched all 27 tickets previously identified as partial. Source 
 - Subsequent Konductor-Diag read-only baseline inspected structures and reported WARN; it did not execute Konductor runtime code. The inspected repository fingerprint remained unchanged.
 - Older V0.2 smoke results are historical, not V0.3 proof.
 
-All Q01–Q40 qualification statuses in this snapshot are NOT_RUN. No K ticket is marked DONE without actual acceptance evidence. Do not report Konductor as production-ready or security-certified.
+In the historical V0.3 snapshot, Q01–Q40 were NOT_RUN. The V0.4 local source report records candidate checks for all 40 scenarios; full normative qualification remains open. No K ticket is marked DONE without actual acceptance evidence. Do not report Konductor as production-ready or security-certified.
 
-## Next milestone
+## Historical V0.3 milestone (see the current V0.4 evidence above)
 
 1. Produce real dependency locks and reproduce clean installation.
 2. Execute the approved local tests, including migration, ledger, fencing, schema and UI cases.
